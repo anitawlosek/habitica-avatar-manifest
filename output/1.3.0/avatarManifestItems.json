@@ -29175,6 +29175,17 @@
         "weapon": "weapon_mystery_202612",
         "shield": "shield_mystery_202612"
       }
+    },
+    "mystery-202701": {
+      "key": "mystery-202701",
+      "text": "Frostflame",
+      "imageFileNames": [
+        "shop_set_mystery_202701"
+      ],
+      "gear": {
+        "weapon": "weapon_mystery_202701",
+        "shield": "shield_mystery_202701"
+      }
     }
   },
   "egg": {
