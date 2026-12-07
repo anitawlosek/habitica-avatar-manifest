@@ -92933,6 +92933,42 @@
     "height": 68,
     "format": "png"
   },
+  "eyewear_armoire_blackWizardsBeard.png": {
+    "fileName": "eyewear_armoire_blackWizardsBeard.png",
+    "width": 114,
+    "height": 90,
+    "format": "png"
+  },
+  "shop_eyewear_armoire_blackWizardsBeard.png": {
+    "fileName": "shop_eyewear_armoire_blackWizardsBeard.png",
+    "width": 68,
+    "height": 68,
+    "format": "png"
+  },
+  "eyewear_armoire_greyWizardsBeard.png": {
+    "fileName": "eyewear_armoire_greyWizardsBeard.png",
+    "width": 114,
+    "height": 90,
+    "format": "png"
+  },
+  "shop_eyewear_armoire_greyWizardsBeard.png": {
+    "fileName": "shop_eyewear_armoire_greyWizardsBeard.png",
+    "width": 68,
+    "height": 68,
+    "format": "png"
+  },
+  "eyewear_armoire_whiteWizardsBeard.png": {
+    "fileName": "eyewear_armoire_whiteWizardsBeard.png",
+    "width": 114,
+    "height": 90,
+    "format": "png"
+  },
+  "shop_eyewear_armoire_whiteWizardsBeard.png": {
+    "fileName": "shop_eyewear_armoire_whiteWizardsBeard.png",
+    "width": 68,
+    "height": 68,
+    "format": "png"
+  },
   "shop_set_mystery_201411.png": {
     "fileName": "shop_set_mystery_201411.png",
     "width": 68,

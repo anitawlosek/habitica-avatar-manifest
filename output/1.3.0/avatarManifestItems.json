@@ -23431,6 +23431,36 @@
         ],
         "notes": "There are shades that let you see secrets? We can neither confirm nor deny that rumor. Increases Intelligence and Perception by 5 each. Enchanted Armoire: Secrets Set (Item 2 of 3).",
         "set": "secrets"
+      },
+      "eyewear_armoire_blackWizardsBeard": {
+        "key": "eyewear_armoire_blackWizardsBeard",
+        "text": "Wizard's Black Beard",
+        "imageFileNames": [
+          "eyewear_armoire_blackWizardsBeard",
+          "shop_eyewear_armoire_blackWizardsBeard"
+        ],
+        "notes": "For a wizard who is mysterious, unpredictable, and cunning. Increases Intelligence by 12. Enchanted Armoire: Wizard Beard Set 1 (Item 1 of 3).",
+        "set": "wizardsBeard"
+      },
+      "eyewear_armoire_greyWizardsBeard": {
+        "key": "eyewear_armoire_greyWizardsBeard",
+        "text": "Wizard's Gray Beard",
+        "imageFileNames": [
+          "eyewear_armoire_greyWizardsBeard",
+          "shop_eyewear_armoire_greyWizardsBeard"
+        ],
+        "notes": "For a wizard who is enigmatic, fanciful, and astute. Increases Intelligence by 12. Enchanted Armoire: Wizard Beard Set 1 (Item 2 of 3).",
+        "set": "wizardsBeard"
+      },
+      "eyewear_armoire_whiteWizardsBeard": {
+        "key": "eyewear_armoire_whiteWizardsBeard",
+        "text": "Wizard's White Beard",
+        "imageFileNames": [
+          "eyewear_armoire_whiteWizardsBeard",
+          "shop_eyewear_armoire_whiteWizardsBeard"
+        ],
+        "notes": "For a wizard who is wise, eccentric, and formidable. Increases Intelligence by 12. Enchanted Armoire: Wizard Beard Set 1 (Item 3 of 3).",
+        "set": "wizardsBeard"
       }
     }
   },
